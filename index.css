@@ -1,0 +1,490 @@
+/* ================= GLOBAL STYLES & VARIABLES ================= */
+:root {
+    --primary-color: #033b4a;
+    --secondary-color: #20c997;
+    --light-green-bg: #00f4ab0c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.text-primary {
+    color: var(--secondary-color);
+}
+
+/* ================= 1. HEADER & HERO SECTION ================= */
+header {
+    background-color: aliceblue;
+    min-height: 100vh;
+}
+
+.test {
+    background-color: #ffffff;
+    border-bottom: 2px solid whitesmoke;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 1.5rem 2rem;
+}
+
+.un_list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.un_list a {
+    margin: 0 15px;
+    font-weight: 650;
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+.un_list a:hover {
+    color: var(--secondary-color);
+}
+
+#logo {
+    font-size: 24px;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.header {
+    display: grid;
+    align-items: center;
+    padding: 7rem 2rem 2rem;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 2rem;
+    max-width: 1100px;
+    margin: auto;
+    min-height: 100vh;
+}
+
+.header .image {
+    max-width: 450px;
+    width: 100%;
+    justify-self: center;
+}
+
+.text_p {
+    color: var(--secondary-color);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.header h1 {
+    font-size: 60px;
+    color: var(--primary-color);
+    text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+}
+
+.title {
+    font-size: 20px;
+    color: var(--primary-color);
+    margin: 10px 0 30px;
+    font-weight: 500;
+}
+
+.social {
+    margin: 1rem 0 2rem;
+}
+
+.social img {
+    width: 35px;
+    height: 35px;
+    padding: 5px;
+    background-color: darkgrey;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+
+.social img:hover {
+    transform: scale(0.85);
+}
+
+.about_me {
+    background-color: var(--secondary-color);
+    color: #ffffff;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 5px;
+    display: inline-block;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.about_me img {
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin-left: 6px;
+    border-radius: 50%;
+}
+
+.about_me:hover {
+    transform: scale(0.95);
+    background-color: #15a076;
+}
+
+/* ================= 2. ABOUT SECTION ================= */
+#about {
+    background-color: aliceblue;
+    padding: 6rem 0;
+}
+
+#about h2,
+#skills h2 {
+    text-align: center;
+    font-size: 38px;
+    color: var(--primary-color);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#about hr,
+#skills hr {
+    width: 100px;
+    height: 3px;
+    background-color: var(--secondary-color);
+    border: none;
+    margin: 8px auto 0;
+}
+
+#about .about-content {
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 3rem;
+}
+
+#about .about-content .col-1 h3 {
+    font-size: 28px;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+#about .about-content .col-1 p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    color: #333;
+}
+
+#about .about-content .col-2 p {
+    margin-bottom: 20px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+/* ================= 3. SKILLS SECTION ================= */
+#skills {
+    background-color: var(--primary-color);
+    padding: 6rem 0;
+}
+
+#skills h2 {
+    color: #ffffff;
+}
+
+#skills .skills-content {
+    margin-top: 3rem;
+    padding: 1.5rem;
+    border-radius: 10px;
+    background-color: #0f272d;
+}
+
+#skills .skills-content .row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+#skills .skills-content .row .item {
+    color: #ddd;
+    background-color: #000000;
+    padding: 1.2rem 1rem;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#skills .skills-content .row .item img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+#skills .skills-content .row .item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(32, 201, 151, 0.25);
+}
+
+/* ================= 4. PORTFOLIO SECTION ================= */
+#portfolio {
+    background-color: #0f272d;
+    padding: 6rem 0;
+}
+
+#portfolio h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+#portfolio hr {
+    width: 100px;
+    height: 3px;
+    background-color: var(--secondary-color);
+    border: none;
+    margin: 0 auto 3rem;
+}
+
+#portfolio .row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+#portfolio .item {
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+#portfolio .item:hover {
+    transform: translateY(-5px);
+}
+
+#portfolio .item img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #f5f5f5;
+    display: block;
+}
+
+#portfolio .item-content {
+    padding: 15px;
+}
+
+#portfolio .item-content h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #222222;
+}
+
+#portfolio .item-content a {
+    display: inline-block;
+    padding: 8px 18px;
+    background: var(--secondary-color);
+    color: #ffffff;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+#portfolio .item-content a:hover {
+    background: #15a076;
+}
+
+/* ================= 5. CONTACT SECTION ================= */
+#contact {
+    background-color: var(--light-green-bg);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 6rem 0;
+}
+
+#contact h2 {
+    text-align: center;
+    font-size: 38px;
+    color: var(--primary-color);
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#contact h2 .headset-icon {
+    width: 34px;
+    height: 34px;
+    fill: var(--primary-color);
+}
+
+#contact .row {
+    margin-top: 3rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2.5rem;
+    align-items: center;
+    background: #ffffff;
+    box-shadow: 3px 3px 20px rgba(0, 0, 0, 0.15);
+    padding: 2.5rem 3rem;
+    border-radius: 10px;
+}
+
+#contact .row .contact-illustration {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+#contact .row input,
+#contact .row textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 12px 14px;
+    background-color: var(--light-green-bg);
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    outline: none;
+    font-family: inherit;
+    font-size: 15px;
+    resize: vertical;
+}
+
+#contact .row input:focus,
+#contact .row textarea:focus {
+    border-color: var(--secondary-color);
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    color: #ffffff;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #15a076;
+}
+
+/* ================= RESPONSIVE MEDIA QUERIES ================= */
+@media (max-width: 900px) {
+    .header {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 8rem;
+    }
+
+    .header .image {
+        max-width: 320px;
+    }
+
+    #portfolio .row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .un_list a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .header h1 {
+        font-size: 42px;
+    }
+
+    #about .about-content {
+        grid-template-columns: 1fr;
+        row-gap: 2rem;
+    }
+
+    #skills .skills-content .row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #contact .row {
+        grid-template-columns: 1fr;
+        row-gap: 2.5rem;
+    }
+
+    #contact .row .contact-illustration {
+        max-width: 250px;
+    }
+}
+
+@media (max-width: 528px) {
+    #portfolio .row,
+    #skills .skills-content .row {
+        grid-template-columns: 1fr;
+    }
+
+    #about h2,
+    #skills h2,
+    #portfolio h2,
+    #contact h2 {
+        font-size: 28px;
+    }
+
+    #contact .row {
+        padding: 2rem 1.2rem;
+    }
+}
